@@ -6,7 +6,7 @@
     android:layout_height="match_parent"
     android:background="@color/background">
 
-    <!-- Top bar -->
+
     <LinearLayout
         android:id="@+id/topBar"
         android:layout_width="match_parent"
@@ -43,7 +43,7 @@
             android:textSize="12sp"/>
     </LinearLayout>
 
-    <!-- Scrollable content -->
+
     <ScrollView
         android:id="@+id/scrollView"
         android:layout_width="match_parent"
@@ -59,7 +59,7 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <!-- === PANEL WALLET (default visible) === -->
+
             <LinearLayout
                 android:id="@+id/panelWallet"
                 android:layout_width="match_parent"
@@ -67,7 +67,7 @@
                 android:orientation="vertical"
                 android:visibility="visible">
 
-                <!-- Balance card -->
+
                 <androidx.cardview.widget.CardView
                     android:layout_width="match_parent"
                     android:layout_height="160dp"
@@ -109,7 +109,7 @@
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
-                <!-- Add Payment Method button -->
+
                 <Button
                     android:id="@+id/btnAddPayment"
                     android:layout_width="match_parent"
@@ -121,7 +121,7 @@
                     android:textColor="@color/white"
                     android:backgroundTint="@color/accent"/>
 
-                <!-- Section title -->
+
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -132,7 +132,7 @@
                     android:textStyle="bold"
                     android:textColor="@color/text_primary"/>
 
-                <!-- Transaction 1 -->
+
                 <androidx.cardview.widget.CardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -184,7 +184,7 @@
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
-                <!-- Transaction 2 -->
+
                 <androidx.cardview.widget.CardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -236,7 +236,7 @@
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
-                <!-- Transaction 3 -->
+
                 <androidx.cardview.widget.CardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -290,7 +290,7 @@
 
             </LinearLayout>
 
-            <!-- === PANEL HOME (GONE) === -->
+
             <LinearLayout
                 android:id="@+id/panelHome"
                 android:layout_width="match_parent"
@@ -334,7 +334,7 @@
                     android:gravity="center"/>
             </LinearLayout>
 
-            <!-- === PANEL TRACK (GONE) === -->
+
             <LinearLayout
                 android:id="@+id/panelTrack"
                 android:layout_width="match_parent"
@@ -398,7 +398,7 @@
                     android:backgroundTint="@color/primary"/>
             </LinearLayout>
 
-            <!-- === PANEL PROFILE (GONE) === -->
+
             <LinearLayout
                 android:id="@+id/panelProfile"
                 android:layout_width="match_parent"
@@ -475,7 +475,7 @@
         </LinearLayout>
     </ScrollView>
 
-    <!-- Bottom Navigation -->
+
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottomNav"
         android:layout_width="match_parent"

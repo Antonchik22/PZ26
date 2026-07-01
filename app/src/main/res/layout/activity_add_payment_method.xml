@@ -6,7 +6,7 @@
     android:layout_height="match_parent"
     android:background="@color/background">
 
-    <!-- Top bar -->
+
     <LinearLayout
         android:id="@+id/topBar"
         android:layout_width="match_parent"
@@ -40,7 +40,7 @@
             android:textStyle="bold"/>
     </LinearLayout>
 
-    <!-- Content -->
+
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -55,7 +55,7 @@
             android:orientation="vertical"
             android:padding="16dp">
 
-            <!-- Card icon and subtitle -->
+
             <ImageView
                 android:layout_width="80dp"
                 android:layout_height="80dp"
@@ -74,14 +74,14 @@
                 android:layout_gravity="center"
                 android:layout_marginBottom="24dp"/>
 
-            <!-- RadioGroup with payment options -->
+
             <RadioGroup
                 android:id="@+id/radioGroupPayment"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical">
 
-                <!-- Credit Card option -->
+
                 <androidx.cardview.widget.CardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -129,7 +129,7 @@
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
-                <!-- PayPal option -->
+
                 <androidx.cardview.widget.CardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -175,7 +175,7 @@
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
-                <!-- Bank Transfer option -->
+
                 <androidx.cardview.widget.CardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -226,7 +226,7 @@
         </LinearLayout>
     </ScrollView>
 
-    <!-- Add button pinned to bottom -->
+
     <Button
         android:id="@+id/btnAdd"
         android:layout_width="match_parent"

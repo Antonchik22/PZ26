@@ -22,7 +22,7 @@ public class DeliverySuccessfulActivity extends AppCompatActivity {
         progressBar.setMax(100);
         progressBar.setProgress(0);
 
-        // Animate progress bar from 0 to 100
+
         ValueAnimator animator = ValueAnimator.ofInt(0, 100);
         animator.setDuration(2000);
         animator.setStartDelay(400);
@@ -34,7 +34,7 @@ public class DeliverySuccessfulActivity extends AppCompatActivity {
         });
         animator.start();
 
-        // "Done" returns to MainActivity and clears the back stack
+
         findViewById(R.id.btnDone).setOnClickListener(v -> {
             Intent intent = new Intent(this, MainActivity.class);
             intent.setFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);

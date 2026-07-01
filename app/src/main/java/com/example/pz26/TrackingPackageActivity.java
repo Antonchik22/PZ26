@@ -34,20 +34,19 @@ public class TrackingPackageActivity extends AppCompatActivity {
         mapView.setTileSource(TileSourceFactory.MAPNIK);
         mapView.setMultiTouchControls(true);
 
-        // Novosibirsk coordinates: starting warehouse → Akademgorodok
         List<GeoPoint> routePoints = Arrays.asList(
-                new GeoPoint(54.9784, 82.8974),  // Novosibirsk centre
+                new GeoPoint(54.9784, 82.8974),
                 new GeoPoint(54.9830, 82.9100),
                 new GeoPoint(54.9900, 82.9250),
                 new GeoPoint(54.9980, 82.9400),
-                new GeoPoint(55.0100, 82.9520),  // Akademgorodok
+                new GeoPoint(55.0100, 82.9520),
                 new GeoPoint(55.0150, 82.9600)
         );
 
         mapView.getController().setZoom(12.5);
         mapView.getController().setCenter(routePoints.get(2));
 
-        // Route polyline
+
         Polyline route = new Polyline();
         route.setPoints(routePoints);
         route.getOutlinePaint().setColor(Color.parseColor("#FF6B35"));
@@ -55,7 +54,7 @@ public class TrackingPackageActivity extends AppCompatActivity {
         route.getOutlinePaint().setAntiAlias(true);
         mapView.getOverlays().add(route);
 
-        // Start marker
+
         Marker startMarker = new Marker(mapView);
         startMarker.setPosition(routePoints.get(0));
         startMarker.setTitle("Склад отправления");
@@ -63,7 +62,7 @@ public class TrackingPackageActivity extends AppCompatActivity {
         startMarker.setAnchor(Marker.ANCHOR_CENTER, Marker.ANCHOR_BOTTOM);
         mapView.getOverlays().add(startMarker);
 
-        // End marker
+
         Marker endMarker = new Marker(mapView);
         endMarker.setPosition(routePoints.get(routePoints.size() - 1));
         endMarker.setTitle("Адрес доставки");

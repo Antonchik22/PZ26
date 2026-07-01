@@ -6,7 +6,7 @@
     android:layout_height="match_parent"
     android:background="@color/background">
 
-    <!-- Top bar -->
+
     <LinearLayout
         android:id="@+id/topBar"
         android:layout_width="match_parent"
@@ -29,7 +29,6 @@
             android:gravity="center"/>
     </LinearLayout>
 
-    <!-- Scrollable content -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -46,7 +45,7 @@
             android:padding="24dp"
             android:gravity="center_horizontal">
 
-            <!-- Success icon -->
+
             <ImageView
                 android:layout_width="100dp"
                 android:layout_height="100dp"
@@ -54,7 +53,7 @@
                 android:layout_marginTop="24dp"
                 android:layout_marginBottom="16dp"/>
 
-            <!-- Title -->
+
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -64,7 +63,6 @@
                 android:textColor="@color/text_primary"
                 android:layout_marginBottom="8dp"/>
 
-            <!-- Subtitle -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -74,7 +72,7 @@
                 android:gravity="center"
                 android:layout_marginBottom="32dp"/>
 
-            <!-- Order details card -->
+
             <androidx.cardview.widget.CardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -129,7 +127,7 @@
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
 
-            <!-- Progress section -->
+
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -161,7 +159,7 @@
         </LinearLayout>
     </ScrollView>
 
-    <!-- Done button -->
+
     <Button
         android:id="@+id/btnDone"
         android:layout_width="match_parent"
